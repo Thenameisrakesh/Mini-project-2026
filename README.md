@@ -17,7 +17,8 @@ How to run
 
 1. Install dependencies (first time only):
 	```powershell
-	cd c:\Users\91903\Desktop\M1PUNEET
+	cd c:\Users\91903\Desktop\filename
+ 
 	npm install
 	```
 2. Start the backend API:
